@@ -13,9 +13,6 @@ Welcome to the bot-todo wiki!
 - [How to Use](How-to-Use)  
   Slack上でのBotの使い方、コマンド例をまとめています。
 
-- [Setup Guide](Setup-Guide)  
-  ローカル環境で本アプリを動かす手順を説明します。
-
 ---
 
 ## 🔗 リポジトリ
