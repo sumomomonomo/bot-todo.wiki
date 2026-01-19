@@ -3,16 +3,27 @@
 Slack上で以下の操作が可能です。
 
 ## Todoの追加
-Slack上で"add taskName"と送信することでtaskNameが追加されます
-
+以下の形式でメッセージを送信すると、Todoが追加されます。
+```
+add taskName
+```
 ## Todoの完了
-Slack上で"done taskName"と送信することでtaskNameのステータスが完了済みになります
-
+以下の形式でメッセージを送信すると、Todoがのステータスが完了済みになります。
+```
+done taskName
+```
 ## Todoの削除
-Slack上で"del taskName"と送信することでtaskNameが削除されます
-
+以下の形式でメッセージを送信すると、Todoが削除されます。
+```
+del taskName
+```
 ## Todo一覧を表示
-Slack上で"list"と送信することでTodo一覧が表示されます
-
+以下の形式でメッセージを送信すると、Todo一覧が表示されます。
+```
+list
+```
 ## 完了済みTodo一覧の表示
-Slack上で"donelist"と送信することで完了済みTodo一覧が表示されます
+以下の形式でメッセージを送信すると、完了済みTodo一覧が表示されます。
+```
+donelist
+```
