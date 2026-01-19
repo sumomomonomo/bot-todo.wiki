@@ -39,7 +39,7 @@ SLACK_SIGNING_SECRET=xxxx
 docker compose up
 ```
 ## 4.Slackで動作確認
-以下で起動したのち、Botを追加したSlackワークスペースで
+以下で起動したのち、Botを追加したSlackワークスペースで[How to Use](How-to-Use) 記載のメッセージを送信
 ```
 yarn start
 ```
